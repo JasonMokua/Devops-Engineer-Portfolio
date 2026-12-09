@@ -10,4 +10,11 @@ I choose the default Ubuntu server because it comes with pre-installed commands.
 VirtualBox assigns the virtual machine a virtual network card and the VirtualBox DHCP system assigns your virtual machine a IP4v address. 
 
 ##### Step By Step Process Of VirtualBox NAT System
-When you run ```curl random_url.com```
+When you run ```curl random_url.com```, you computer first needs to resolve the domain name into an IP address. It does this by sending a query to the configured DNS server.
+Once the IP address has been fetched,  the curl application makes a request to Ubuntu and Ubuntu network stack starts to create packets that includes the data and network headers and also decides which
+network interface the packets well be sent to.
+
+The packets are then sent to the network interface card, which in this case is enp0s3. The virtual network card interface tax queue (TX) holds the packets waiting to be transmitted. The Linux network drive notifies the virtual network card interface that the packets are ready to be sent. The virtual network card sends the packets to VirtualBox's networking system. 
+
+Since I'm using a NAT networking mode, the source IP address ( virtual machine's private address ) of the packets is switched to the host's IP address and VirtualBox's networkking system keeps track of this by  
+
