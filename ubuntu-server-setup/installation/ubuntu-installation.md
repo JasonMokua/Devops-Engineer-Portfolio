@@ -16,5 +16,8 @@ network interface the packets well be sent to.
 
 The packets are then sent to the network interface card, which in this case is enp0s3. The virtual network card interface tax queue (TX) holds the packets waiting to be transmitted. The Linux network drive notifies the virtual network card interface that the packets are ready to be sent. The virtual network card sends the packets to VirtualBox's networking system. 
 
-Since I'm using a NAT networking mode, the source IP address ( virtual machine's private address ) of the packets is switched to the host's IP address and VirtualBox's networkking system keeps track of this by  
+Since I'm using a NAT networking mode, the source IP address ( virtual machine's private address ) of the packets is switched to the host's IP address and VirtualBox's networking system keeps track of this by keeping a translation table. VirtualBox then forwards the packets from the host IP computer to the specified destination.
+
+The server sends back to response and VirtualBox uses its translation table to determine which virtual machine the response belongs to.Once the packets reach the virtual machine, Ubuntus networking stack breaks down the packets and sends the data back to application, in this case curl. 
+
 
