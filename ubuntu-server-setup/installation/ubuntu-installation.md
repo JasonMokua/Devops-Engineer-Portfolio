@@ -27,7 +27,13 @@ A proxy server is a intermediary that sits between your computer and the interne
 A Mirror is a server that stores packages. When you use apt to download, you are downloading from a mirror.
 
 #### Guided Storage Configuration
-Guided storage section is how you want your storage arranged.
+Guided storage section is about how you want your storage arranged. 
+I choose this option because you can easily increase or decrease the logical volume without changing the disk. 
+A logical volume is a part of a pool of storage.
+A volume group is a pool of storage.
+A physical volume can be a physical disk or a virtual disk or one partition.
+An dynamically allocated virtual disk is a disk that grows as data is added to it until it reaches its set limit.
+
 
 
 
