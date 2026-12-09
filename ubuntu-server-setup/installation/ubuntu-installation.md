@@ -9,7 +9,7 @@ I choose the default Ubuntu server because it comes with pre-installed commands.
 #### Network Connections
 VirtualBox assigns the virtual machine a virtual network card and the VirtualBox DHCP system assigns your virtual machine a IP4v address. 
 
-##### Step By Step Process Of VirtualBox NAT System
+##### Step By Step Process Of VirtualBox NAT Networking System works
 When you run ```curl random_url.com```, you computer first needs to resolve the domain name into an IP address. It does this by sending a query to the configured DNS server.
 Once the IP address has been fetched,  the curl application makes a request to Ubuntu and Ubuntu network stack starts to create packets that includes the data and network headers and also decides which
 network interface the packets well be sent to.
@@ -19,5 +19,19 @@ The packets are then sent to the network interface card, which in this case is e
 Since I'm using a NAT networking mode, the source IP address ( virtual machine's private address ) of the packets is switched to the host's IP address and VirtualBox's networking system keeps track of this by keeping a translation table. VirtualBox then forwards the packets from the host IP computer to the specified destination.
 
 The server sends back to response and VirtualBox uses its translation table to determine which virtual machine the response belongs to.Once the packets reach the virtual machine, Ubuntus networking stack breaks down the packets and sends the data back to application, in this case curl. 
+
+#### Proxy Server
+A proxy server is a intermediary that sits between your computer and the internet. I have left this blank as I did not need to use this feature.
+
+#### Mirror 
+A Mirror is a server that stores packages. When you use apt to download, you are downloading from a mirror.
+
+#### Guided Storage Configuration
+Guided storage section is how you want your storage arranged.
+
+
+
+
+
 
 
