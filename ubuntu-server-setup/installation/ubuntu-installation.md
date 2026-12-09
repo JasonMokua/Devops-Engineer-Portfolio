@@ -10,3 +10,4 @@ I choose the default Ubuntu server because it comes with pre-installed commands.
 VirtualBox assigns the virtual machine a virtual network card and the VirtualBox DHCP system assigns your virtual machine a IP4v address. 
 
 ##### Step By Step Process Of VirtualBox NAT System
+When you run ```curl random_url.com```
