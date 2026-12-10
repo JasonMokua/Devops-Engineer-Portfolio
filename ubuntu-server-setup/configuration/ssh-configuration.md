@@ -9,3 +9,10 @@ It checks the host headers and fills your command with the default default setti
 
 
 for Linux:  /etc/ssh/ssh_config```
+
+
+
+
+
+
+
