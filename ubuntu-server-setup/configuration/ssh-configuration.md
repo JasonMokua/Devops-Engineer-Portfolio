@@ -2,12 +2,8 @@
 
 #### SSH Client
 The SSH client checks its client configurations before attempting to connect with the server.
-It checks the host headers and fills your command with the default default settings if unspecified 
-
-
-```for Windows : %USERPROFILE%\.ssh\config
-for Linux:  /etc/ssh/ssh_config```
-
+It checks the host headers and fills your command with the default settings if unspecified.
+the client configuration for windows is ```%USERPROFILE%\.ssh\config```   and for linux its ```/etc/ssh/ssh_config```
 
 
 
