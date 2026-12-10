@@ -7,7 +7,12 @@ the client configuration for Windows is ```%USERPROFILE%\.ssh\config```   and fo
 
 #### SSH Authentication 
 If you are using SSH-key based authentication to log in, then SSH will use your private key file
-to make a digital signature and then send it to Linux to verify it using authorised_key file.
+to make a digital signature.The digital signature is sent, and Linux will use its public key in ```.ssh/authorized_keys``` that matches your private key to verify the signature. However, if you are not using 
+key based authentication, then this part is skipped.
+
+#### SSH Daemon
+
+
 
 
 
