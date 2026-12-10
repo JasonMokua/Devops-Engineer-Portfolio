@@ -11,7 +11,7 @@ to make a digital signature.The digital signature is sent, and Linux will use it
 key based authentication, then this part is skipped.
 
 #### SSH Daemon
-
+SSH Daemon (sshd) is the background process that receives the ssh connection. This configuration file, ```/etc/ssh/sshd_config ```, determines the port, which users are allowed or denied and what authentication methods are used.
 
 
 
