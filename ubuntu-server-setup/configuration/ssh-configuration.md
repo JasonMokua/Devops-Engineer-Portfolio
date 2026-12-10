@@ -6,8 +6,6 @@ It checks the host headers and fills your command with the default default setti
 
 
 ```for Windows : %USERPROFILE%\.ssh\config
-
-
 for Linux:  /etc/ssh/ssh_config```
 
 
