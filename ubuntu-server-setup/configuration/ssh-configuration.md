@@ -4,8 +4,9 @@
 The purpose of  ```/etc/ssh/sshd_config``` is to define the rules and settings for incoming clients connecting to the server.
 The purpose of ```/etc/ssh/ssh_config```  is for the client machine to define the default connection parameters.
 The purpose of ```/etc/ssh/ssh_hosts_*``` is to prove the host’s server identity and there are multiple keys because some clients use different encryption algorithms.
-
-
+The purpose of ```~/.ssh/authorised_keys``` is to hold the public key of  trusted clients and SSH uses these keys to prove that an incoming client connection has the corresponding private key.
+ ```~/.ssh/known_hosts``` is used to store the host keys (public keys) that you have previously trusted and connected to. 
+ A client SSH is the computer that's trying to connect to the SSH server and the SSH server is the computer that is being connected to.
 
 
 
