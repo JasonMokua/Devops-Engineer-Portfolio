@@ -8,6 +8,9 @@ The purpose of ```~/.ssh/authorised_keys``` is to hold the public key of  truste
  ```~/.ssh/known_hosts``` is used to store the host keys (public keys) that you have previously trusted and connected to. 
  A client SSH is the computer that's trying to connect to the SSH server and the SSH server is the computer that is being connected to.
 
+#### Generate and configure SSH keys
+ An SSH key-pair is two files that are generated ( a public and private file). They are asymmetric encryption using two different keys. One key encrypts and the other key decrypts. Public keys are safe to share with others while privates should only be stored on your computer and never be shared. Key-based authentication is beneficial because you don’t have to continually log in and enter your password. Additionally, it is more secure than having a password that can be cracked. Authorised keys are used to store trusted clients' public keys.
+
 
 
 #### SSH Client
