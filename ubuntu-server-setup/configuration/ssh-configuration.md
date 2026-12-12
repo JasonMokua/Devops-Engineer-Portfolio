@@ -1,5 +1,14 @@
 # SSH Configuration
 
+#### The purpose of each SSH configuration file and the different between SSH server and SSH client
+The purpose of  ```/etc/ssh/sshd_config``` is to define the rules and settings for incoming clients connecting to the server.
+The purpose of ```/etc/ssh/ssh_config```  is for the client machine to define the default connection parameters.
+The purpose of ```/etc/ssh/ssh_hosts_*``` is to prove the host’s server identity and there are multiple keys because some clients use different encryption algorithms.
+
+
+
+
+
 #### SSH Client
 The SSH client reads multiple client-side configuration files before attempting to connect with the server.
 It checks the host headers and fills your command with the default settings if unspecified.
