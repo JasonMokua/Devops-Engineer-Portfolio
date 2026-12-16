@@ -18,10 +18,15 @@ This involves disabling logging in with passwords, blocking the root account fro
 
 ### Implementation Steps
 
-First install and enable OpenSSH server 
+First install and enable OpenSSH server. Next, check if it is enabled by looking at its status.
 ```
 sudo apt install openssh-server
 sudo systemctl enable ssh
 sudo systemctl status ssh
+
+```
+Secondly, you generate a public and private key using ed25519 because its considered superior to other digital signature algorithms.
+```
+ssh-keygen -t ed25519
 
 ```
