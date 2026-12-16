@@ -30,3 +30,22 @@ Secondly, you generate a public and private key using ed25519 because its consid
 ssh-keygen -t ed25519
 
 ```
+
+You move your public key from your windows computer to your Ubuntu Linux server.
+```
+scp C://Users/Jason/.ssh/id_ed25519.pub jason@127.0.0.1:~/
+
+chmod 700 .ssh
+
+cat id_ed22519.pub >> authorized_keys
+
+```
+
+You modify the SSH daemon file to remove users ability to log in with a password, you enable SSH key authentication and you stop anyone from logging in as root. 
+```
+PermitRootLogin no
+PasswordAuthentication yes
+PermitEmptyPasswords no
+PubkeyAuthentication yes
+
+```
