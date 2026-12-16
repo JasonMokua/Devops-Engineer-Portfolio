@@ -6,3 +6,11 @@ I will be building and securing a Ubuntu server. The first step is to install an
 Next, I will be creating individual accounts rather than allowing anyone to log in as root. 
 Once the accounts have been created, I will modify the ssh daemon configuration file to strengthen the security.
 This involves disabling logging in with passwords, blocking the root account from logging in and enabling SSH key authentication.
+
+### Technologies Used
+ - Ubuntu Server
+ - OpenSSH
+ - SSH Daemon
+ - Windows 11
+ - CMD (command prompt)
+ - Public and Private keys
