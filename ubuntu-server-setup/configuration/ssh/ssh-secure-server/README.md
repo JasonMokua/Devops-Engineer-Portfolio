@@ -14,3 +14,14 @@ This involves disabling logging in with passwords, blocking the root account fro
  - Windows 11
  - CMD (command prompt)
  - Public and Private keys
+
+
+### Implementation Steps
+
+First install and enable OpenSSH server 
+```
+sudo apt install openssh-server
+sudo systemctl enable ssh
+sudo systemctl status ssh
+
+```
