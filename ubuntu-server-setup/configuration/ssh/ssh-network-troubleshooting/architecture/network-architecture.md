@@ -6,5 +6,5 @@ flowchart TD
     d[" SSH Key Authentication "]
     E[" Dedicated user Jason "]
     f[" Secure Remote Access"]
-    A -->|"SSH connection"| B --> c --> d --> E --> f
+    A -->|"localhost:22"| B -->|["Forward to guest:22"]| c --> d --> E --> f
  ```
